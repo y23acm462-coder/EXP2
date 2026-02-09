@@ -1,0 +1,5 @@
+this is file3
+hello
+hi
+monkey
+mango
